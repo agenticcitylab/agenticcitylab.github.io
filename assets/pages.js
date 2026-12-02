@@ -93,7 +93,7 @@
         <div><span class="mono meta">Research interests</span><div class="ints">${p.interests.map(t => `<span>${E(t)}</span>`).join('')}</div></div>
         ${p.id === 'chengbo' && D.education ? `<div><span class="mono meta">Education</span><ul class="edu">${D.education.map(e => `<li><span class="mono num">${E(e.years)}</span><span><b>${E(e.degree)}</b>${E(e.school)}</span></li>`).join('')}</ul></div>` : ''}
         <div class="proj-links">${opt.peopleHref ? `<a class="btn solid" href="${opt.peopleHref}">People page →</a>` : ''}${p.links.map(l => `<a class="btn" href="${link(l.url)}"${l.url === 'HOME' ? '' : ' target="_blank" rel="noopener"'}>${E(l.label)}${l.url === 'HOME' ? ' →' : ' ↗'}</a>`).join('')}</div>
-        <div class="copy"><code>${E(p.email)}</code><button type="button" data-copy="${E(p.email)}">Copy</button></div>`;
+        ${p.email ? `<div class="copy"><code>${E(p.email)}</code><button type="button" data-copy="${E(p.email)}">Copy</button></div>` : ''}`;
       body.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => copyTo(b, b.dataset.copy, 'Copied', 'Copy')));
       ACL.openModal(dlg, o); return true; };
     return { open };
