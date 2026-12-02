@@ -103,7 +103,7 @@
     const D = opt.D, grid = opt.grid;
     grid.innerHTML = D.people.map(p => `<button type="button" class="member" data-id="${p.id}">
         <span class="mph"><img src="${ACL.IMG}${p.photo}" alt="${E(p.name)}" loading="lazy"></span>
-        <span class="mrole mono">${E(p.role)}</span><span class="mname">${E(p.name)}</span><span class="mtitle">${E(p.title)}</span><span class="nb">${E(p.brief)}</span>
+        <span class="mrole mono">${E(p.role)}</span><span class="mname">${E(p.name)}</span><span class="mtitle">${E(p.title)}</span><span class="mdir"><span class="mono meta">Research direction</span><span class="nb">${E(p.brief)}</span></span>
         <span class="more">Profile →</span></button>`).join('');
     const pd = ACL.personDialog({ D, dialog: opt.dialog, home: opt.home });
     grid.addEventListener('click', e => { const c = e.target.closest('.member'); if (c) pd.open(c.dataset.id, { hash: c.dataset.id }); });
