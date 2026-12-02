@@ -327,7 +327,7 @@ window.ACL_DATA = {
             "He is a PhD student in Transportation Engineering at McGill University, supervised by Prof. Jiangbo Yu, and studied urban planning at Harbin Institute of Technology (Shenzhen) and Xiamen University."],
       interests: ["LLM agents for transportation", "Human–AI interaction", "On-demand delivery networks", "Active travel and urban environments", "Spatial networks and accessibility"],
       links: [{ label: "Personal site", url: "HOME" }, { label: "Google Scholar", url: "https://scholar.google.com/citations?user=c6YsYRwAAAAJ" }, { label: "ORCID", url: "https://orcid.org/0009-0003-7872-4519" }, { label: "GitHub", url: "https://github.com/Nicholas0027" }, { label: "LinkedIn", url: "https://www.linkedin.com/in/chengbo-zhang-ba036032a/" }] },
-    { id: "linzhen", name: "Linzhen Yang", role: "Member", title: "PhD student, Urban and Rural Planning, South China University of Technology",
+    { id: "linzhen", name: "Linzhen Yang", role: "PhD Researcher", title: "PhD student, Urban and Rural Planning, South China University of Technology",
       photo: "linzhen-yang.webp", thumb: "linzhen-yang.webp", place: "Guangzhou, China",
       brief: "Works on how flooding changes travel and access to healthcare, and how cities keep healthcare and logistics services running.",
       bio: ["Linzhen studies how flooding changes the way people travel and reach healthcare, and how cities can keep healthcare and logistics services running. The work combines flood simulation, mobility data and spatial analysis, with first-author papers in Urban Climate on flood risk to logistics facilities in the Pearl River Delta and in Scientific Reports on social vulnerability in Chinese floodplains.",
